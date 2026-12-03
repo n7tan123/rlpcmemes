@@ -1,0 +1,8 @@
+Bootstrap 5.3.8
+https://getbootstrap.com/docs/5.3/getting-started/introduction/
+Licença MIT preservada em public/vendor/LICENCA-BOOTSTRAP.txt.
+
+Vídeos
+Os vídeos exibidos foram publicados originalmente no YouTube. Os links estão em
+dados/youtube.json e o título e o canal de cada um aparecem na página do vídeo.
+Uso acadêmico, sem fins comerciais.

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="RLPCmemes: assista aos memes do grupo e organize seus favoritos.">
+  <title>Início | RLPCmemes</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
+    <div class="container">
+      <a class="navbar-brand" href="/">RLPC<span class="brand-dot">memes</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="/index.html">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="/catalogo.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="/categorias.html">Categorias</a></li>
+          <li class="nav-item"><a class="nav-link" href="/favoritos.html">Favoritos</a></li>
+          <li class="nav-item"><a class="nav-link" href="/historico.html">Histórico</a></li>
+          <li class="nav-item"><a class="nav-link" href="/colecoes.html">Coleções</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container" id="conteudo">
+    <p class="eyebrow">Bem-vindo ao RLPCmemes</p>
+    <h1 class="mb-3">Vídeos</h1>
+
+    <form id="pesquisa" class="mb-4">
+      <label for="busca" class="form-label">Buscar vídeos</label>
+      <input id="busca" class="form-control" type="search" placeholder="Digite o nome do vídeo">
+    </form>
+
+    <p id="status" class="status" role="status">Carregando catálogo...</p>
+    <div id="videos" class="row g-4"></div>
+  </main>
+
+  <footer>
+    <div class="container d-flex justify-content-between flex-wrap gap-2">
+      <span><strong>RLPCmemes</strong> · Os memes do grupo em um só lugar.</span>
+      <span>Favoritos e coleções ficam salvos neste navegador.</span>
+    </div>
+  </footer>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="aviso" class="toast" role="status" aria-live="polite">
+      <div class="d-flex">
+        <div class="toast-body" id="aviso-texto"></div>
+        <button class="btn-close me-2 m-auto" type="button" data-bs-dismiss="toast" aria-label="Fechar aviso"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/vendor/bootstrap.bundle.min.js"></script>
+  <script type="module" src="/pages/index.js"></script>
+</body>
+</html>

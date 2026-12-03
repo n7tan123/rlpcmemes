@@ -1,0 +1,43 @@
+DIVISÃO DO PROJETO
+
+Natan: página inicial e catálogo
+Arquivos: public/index.html, public/pages/index.js, public/catalogo.html,
+public/pages/catalogo.js.
+Responsabilidade: miniaturas, busca, categorias no filtro e ordenação.
+Também organiza a base compartilhada, servidor, configuração e hospedagem.
+
+Bernardo: reprodução e categorias
+Arquivos: public/assistir.html, public/pages/assistir.js,
+public/categorias.html, public/pages/categorias.js.
+Responsabilidade: player, retomada, inclusão em coleções e navegação por categoria.
+
+Carlos: favoritos e histórico
+Arquivos: public/favoritos.html, public/pages/favoritos.js,
+public/historico.html, public/pages/historico.js.
+Responsabilidade: salvar/remover favoritos, busca e limpeza do histórico.
+
+Lucas: coleções e detalhes da coleção
+Arquivos: public/colecoes.html, public/pages/colecoes.js,
+public/colecao.html, public/pages/colecao.js.
+Responsabilidade: criar, renomear e excluir coleções; remover vídeos da coleção.
+
+BASE COMPARTILHADA
+
+public/css/style.css: aparência comum.
+public/js/comum.js: acesso às APIs, cards e armazenamento da biblioteca.
+server.js: servidor HTTP, APIs e leitura parcial de vídeos.
+scripts/baixar.js: download dos vídeos listados em dados/youtube.json.
+scripts/indexar.js: leitura dos vídeos e geração de miniaturas.
+dados/videos.config.json: títulos e categorias definidos pelo responsável.
+
+ORDEM DE TRABALHO E COMMITS
+
+Os arquivos de cada integrante estão em partes-por-integrante/<nome>.
+Cada um faz o commit da sua parte com a própria conta do GitHub.
+O passo a passo completo está no COMECE-AQUI.txt.
+
+1. Natan cria o repositório, adiciona os colegas e envia a base (pasta Natan).
+2. Bernardo, Carlos e Lucas clonam, copiam a própria pasta public e fazem commit.
+3. Natan baixa os vídeos (npm run baixar), testa tudo e faz o último commit.
+4. Antes da apresentação, todos executam as funcionalidades das próprias páginas
+   e praticam uma alteração pequena ao vivo.

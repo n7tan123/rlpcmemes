@@ -1,0 +1,68 @@
+RLPCMEMES
+
+Plataforma simples para assistir aos memes escolhidos pelo grupo.
+A página inicial mostra uma busca e uma grade de miniaturas. Os vídeos ficam
+guardados no próprio servidor e tocam dentro do site, sem redirecionar para o YouTube.
+Não existe cadastro nem postagem de vídeos.
+
+EXECUTAR NO COMPUTADOR
+
+Requisitos: Node.js 22 ou superior, FFmpeg (com ffprobe) e yt-dlp no PATH.
+No Windows: winget install OpenJS.NodeJS.LTS Gyan.FFmpeg yt-dlp.yt-dlp
+Feche e abra o terminal depois de instalar.
+
+Dentro desta pasta:
+
+npm run baixar
+npm start
+
+Acesse http://127.0.0.1:3000.
+Não abra os arquivos HTML diretamente: eles consultam as APIs do servidor.
+Não é necessário executar npm install.
+
+VÍDEOS
+
+Os links ficam em dados/youtube.json. O comando npm run baixar:
+1. baixa cada vídeo em MP4 (H.264 + AAC) para a pasta media/;
+2. grava título e canal em dados/videos.config.json;
+3. gera a duração e uma miniatura de cada vídeo.
+
+Depois de baixados, os vídeos são arquivos locais servidos pela aplicação.
+Para trocar os vídeos, edite dados/youtube.json e execute npm run baixar de novo.
+Títulos, categorias e descrições podem ser ajustados em dados/videos.config.json
+(use o nome do arquivo como chave). Depois de editar, execute npm run indexar.
+O campo opcional miniaturaEm define o segundo escolhido para a miniatura.
+
+PÁGINAS
+
+index.html: miniaturas e busca por título.
+catalogo.html: filtros por categoria e ordenação por título ou duração.
+assistir.html: reprodução, favorito e inclusão em coleção.
+categorias.html: categorias e quantidade de vídeos, com filtro ao abrir.
+favoritos.html: busca e remoção de favoritos.
+historico.html: vídeos assistidos, retomada e limpeza do histórico.
+colecoes.html: criação e listagem de coleções.
+colecao.html: vídeos da coleção, mudança de nome e exclusão.
+
+DADOS PESSOAIS
+
+Favoritos, histórico e coleções ficam no localStorage do navegador, sem conta.
+Não são sincronizados entre aparelhos. Limpar os dados do navegador remove a biblioteca.
+
+APIs
+
+GET /api/videos: catálogo dos vídeos disponíveis, com duração e miniatura.
+GET /api/categorias: categorias existentes e quantidade de vídeos em cada uma.
+
+O catálogo usa as duas requisições para preencher os vídeos e o filtro de categorias.
+São APIs da própria aplicação.
+
+TESTES
+
+npm test
+
+HOSPEDAGEM E ENTREGA
+
+Veja documentacao/VPS.txt, documentacao/DIVISAO.txt,
+documentacao/REQUISITOS.txt e documentacao/APRESENTACAO.txt.
+O enunciado original está em referencia/atividade-a3.pdf.

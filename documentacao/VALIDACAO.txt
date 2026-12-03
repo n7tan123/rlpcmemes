@@ -1,0 +1,30 @@
+VALIDAÇÃO LOCAL
+
+Sete testes automatizados aprovados:
+- Persistência e alternância de favoritos.
+- Persistência de histórico e coleções.
+- Tratamento de armazenamento inválido e sem espaço.
+- Acesso às oito páginas e seus arquivos de interface.
+- Respostas das duas APIs e contagens das categorias.
+- Reprodução parcial: intervalos normais, finais e inválidos.
+- Bloqueio de arquivos internos e de postagem de vídeos.
+
+Conferência no navegador:
+- Busca por título e carregamento de miniaturas.
+- Player carregou os vídeos da pasta media, com metadados e estado de reprodução disponível.
+- Favorito salvo entre páginas e removido pela interface.
+- Criação, renomeação e exclusão de coleção.
+- Inclusão e remoção de vídeo da coleção.
+- Registro e limpeza do histórico.
+- Menu recolhível.
+- Sem rolagem horizontal nas larguras de 390 e 1280 pixels.
+
+A retomada usa currentTime e o histórico salvo. O ambiente de conferência carregou
+o player, mas não foi usada uma reprodução integral dos vídeos como validação.
+Recomenda-se conferir a retomada durante uma reprodução normal na apresentação.
+
+Docker Compose: configuração validada.
+Build Docker: não concluído; houve timeout ao obter a imagem base do Docker Hub.
+O servidor Node.js foi executado e testado diretamente no computador.
+Hospedagem na VPS: não realizada.
+Publicação no GitHub e commits dos integrantes: não realizados.

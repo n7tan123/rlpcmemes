@@ -1,0 +1,28 @@
+ROTEIRO DE DEMONSTRAÇÃO
+
+Natan
+Apresentar a proposta: o RLPCmemes reúne os memes escolhidos pelo grupo, assistidos no próprio site.
+Explicar o npm run baixar: baixa os vídeos uma vez para a pasta media e gera as miniaturas.
+Buscar um título na home e filtrar uma categoria no catálogo.
+Mostrar no navegador as respostas de /api/videos e /api/categorias e explicar onde
+cada resposta é usada. Mostrar também as duas requisições na aba de rede.
+
+Bernardo
+Abrir Categorias e escolher uma categoria.
+Reproduzir um vídeo, pausar, sair e voltar para mostrar a retomada.
+Explicar como o arquivo local é servido e como a miniatura é criada.
+
+Carlos
+Adicionar um favorito, abrir a página de favoritos, buscar e remover.
+Mostrar o histórico e o modal de confirmação da limpeza.
+Explicar que esses dados ficam no navegador e não em uma conta.
+
+Lucas
+Criar uma coleção. Abrir um vídeo e adicioná-lo à coleção.
+Abrir a coleção, renomear, remover o vídeo e mostrar a exclusão com confirmação.
+
+Todos
+Demonstrar o menu em uma tela pequena.
+Preparar alterações pequenas nas próprias páginas: mudar um texto, ajustar o filtro,
+alterar a ordem dos cards ou acrescentar uma validação.
+Não remover funcionalidades somente para tornar a demonstração mais curta.

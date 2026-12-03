@@ -1,0 +1,34 @@
+CONFERÊNCIA DO ENUNCIADO A3
+
+Tema: RLPCmemes, plataforma com os memes escolhidos pelo grupo, hospedados na VPS.
+Problema atendido: assistir e organizar os vídeos em uma interface simples, sem sair do site.
+
+Até 4 integrantes: Natan, Bernardo, Carlos e Lucas.
+Duas páginas por integrante: a divisão soma oito páginas, descritas em DIVISAO.txt.
+
+Funcionalidades: busca, filtros, ordenação, player, retomada, favoritos,
+histórico e coleções. As páginas trabalham com dados e ações reais.
+
+Identidade visual e navegação: menu compartilhado, cores e componentes consistentes.
+
+Pelo menos duas requisições a APIs:
+/api/videos preenche os cards e o player.
+/api/categorias preenche as categorias, contagens e o seletor do catálogo.
+Os dois endpoints são HTTP e retornam dados obtidos dos vídeos locais.
+A implementação não utiliza uma API de terceiros.
+
+Bootstrap: grid responsivo, navbar recolhível, cards, botões, formulários,
+modais de confirmação e avisos toast. Os arquivos do framework são locais.
+
+Usabilidade: labels nos formulários, foco visível, navegação por teclado,
+mensagens de erro, estados vazios, confirmação de remoção e layout responsivo.
+
+Código-fonte: pronto para ser colocado no GitHub. A publicação e os commits reais
+dos quatro integrantes ainda devem ser realizados pelo grupo.
+
+Documentação: LEIA-ME.txt descreve proposta, funcionalidades e APIs.
+
+Apresentação: roteiro em APRESENTACAO.txt. Cada integrante deverá compreender
+suas páginas, pois o professor poderá pedir alterações durante a demonstração.
+
+O enunciado está guardado em referencia/atividade-a3.pdf.

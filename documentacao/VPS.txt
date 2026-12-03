@@ -1,0 +1,49 @@
+HOSPEDAR NA VPS COM DOCKER
+
+Requisitos: VPS Linux com Docker, Docker Compose e Nginx instalados.
+Os comandos pressupõem que esta pasta foi copiada para /opt/rlpcmemes.
+Nenhum acesso à VPS foi realizado nesta entrega.
+
+1. Dentro de /opt/rlpcmemes, execute:
+
+   docker compose up -d --build
+
+2. Confira a inicialização:
+
+   docker compose logs --tail=50
+   curl http://127.0.0.1:3000/api/videos
+
+3. Copie deploy/nginx.conf para /etc/nginx/sites-available/rlpcmemes.
+   Troque rlpcmemes.seudominio.com pelo domínio que apontará para a VPS.
+   Habilite o arquivo em sites-enabled, valide a configuração com nginx -t
+   e recarregue o Nginx. Preserve as configurações dos outros sites da VPS.
+
+4. Configure HTTPS para o domínio com o gerenciador de certificados usado na VPS.
+   Se usar Certbot com Nginx, execute certbot --nginx -d SEU_DOMINIO.
+   A porta 3000 fica acessível somente localmente; o acesso público passa pelo Nginx.
+
+5. Para baixar os vídeos direto na VPS, instale o yt-dlp e execute npm run baixar.
+   Ou copie os arquivos .mp4 para /opt/rlpcmemes/media.
+   Atualize títulos e categorias em dados/videos.config.json antes de reconstruir.
+   Ao alterar código ou configuração:
+
+   docker compose up -d --build
+
+   Se somente adicionou ou removeu arquivos em media, execute:
+
+   docker compose exec rlpcmemes npm run indexar
+
+   As miniaturas e o catálogo são gerados dentro do container. Ao recriá-lo,
+   o servidor gera novamente esses arquivos a partir da pasta media.
+
+6. Faça uma cópia de segurança da pasta media, do arquivo de configuração e do código.
+   A biblioteca pessoal fica nos navegadores; ela não faz parte do backup da VPS.
+
+SEM DOCKER
+
+Instale Node.js 22+ e FFmpeg. Na pasta do projeto, execute npm start.
+Configure um serviço persistente para reiniciar o processo após reiniciar a VPS.
+Use o mesmo proxy do Nginx apontando para 127.0.0.1:3000.
+
+A aplicação serve arquivos, mas não converte formatos nem implementa transmissão
+adaptativa. A capacidade simultânea depende do disco e da conexão da VPS.
